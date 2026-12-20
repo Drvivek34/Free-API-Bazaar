@@ -13,3 +13,4 @@ Add via [CONTRIBUTING.md](../CONTRIBUTING.md) or the [submission form](https://g
 | Entry | Description |
 |---|---|
 | [OpenRouter](openrouter/) | Free model variants use platform-level requests-per-minute and requests-per-day caps that can change by policy and account history. The official limits page says to check current usage through GET /api/v1/key and to honor X-RateLimit-* and Retry-After headers. |
+| [OriginCoder](origincoder/) | OpenAI-compatible gateway with a permanent, no-card `$0/$0` free channel for `deepseek-v4.1-flash` (shared capacity; other models pay-as-you-go). |
